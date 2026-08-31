@@ -1,5 +1,6 @@
 # Network-Build-for-Wayne-Enterprises
 (Project done utilising Cisco Packet Tracer)
+<img width="1140" height="553" alt="Finaaaaal" src="https://github.com/user-attachments/assets/c6b76a25-e083-407c-b70d-f28adc314ab5" />
 
 <h2> Objective </h2>
 
@@ -20,17 +21,10 @@ I have been asked to design, install, test and evaluate a network in a new offic
 
 <h2> Tools Used </h2>
 
-Security Information and Event Management (SIEM) system for log ingestion and analysis.
-Network analysis tools (such as Wireshark) for capturing and examining network traffic.
-Telemetry generation tools to create realistic network traffic and attack scenarios.
-Steps
+* Cisco Packet Tracer
+* Oracle VirtualBox
+* DNS Manager
+* DHCP Manager
+* Windows Defender
+* Wireshark
 
-<h2> Steps </h2>
-
-drag & drop screenshots here or use imgur and reference them using imgsrc
-
-Every screenshot should have some text explaining what the screenshot is about.
-
-Example below.
-
-Ref 1: Network Diagram
