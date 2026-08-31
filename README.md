@@ -7,7 +7,7 @@ I have been asked to design, install, test and evaluate a network in a new offic
 
 <h2> Skills Learned </h2>
 
-•Network Design
+* Network Design
 
 <h2> Tools Used </h2>
 
